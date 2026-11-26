@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: f1317aa2818e13f48b2c12d22991aec8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8076975832625121653
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_0"
+  - first:
+      213: -4738151462255036956
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_1"
+  - first:
+      213: -4286697034033173960
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_2"
+  - first:
+      213: -6448389202816705427
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_3"
+  - first:
+      213: 4577487652638285849
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_4"
+  - first:
+      213: -8869382080921225549
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_5"
+  - first:
+      213: 3189775264840116822
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_6"
+  - first:
+      213: 720055386136913515
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_7"
+  - first:
+      213: 1158936799361764741
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_8"
+  - first:
+      213: -7038147711879888430
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_9"
+  - first:
+      213: -1487818372172893354
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_10"
+  - first:
+      213: -2433316676428452458
+    second: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+      (1)_11"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_0"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 941
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86f6fc1641d8ef80800000000000000
+      internalID: -8076975832625121653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_1"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 941
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedfdc03d21477444b468a5d5f58b8b8
+      internalID: 297829269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_2"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 941
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d4f01ede57169a4197abc61217b91cf
+      internalID: 784598066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_3"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 628
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d22f530270ee8d343b63d54f885f4a3c
+      internalID: 1223095817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_4"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 628
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a969cc247587d5439c6453610cf7c80
+      internalID: -252762262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_5"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 628
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9172bd201885a4409a508bbb8a04154
+      internalID: -1811190233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_6"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 315
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2327ad7100479164296b569523ab9eff
+      internalID: 1590424674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_7"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 315
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8913deea1af94cb4ab9d795644e09c08
+      internalID: 1861550775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_8"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 315
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c44beace5ef1a4aa7c8e11f00d0ef8
+      internalID: 2062104413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_9"
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1043163f31823e6478fa60db7d06c3e4
+      internalID: -2122603046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_10"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 2
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ab59c0f59c8f2499d21507a5a6bee2
+      internalID: -185716554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8
+        (1)_11"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 2
+        width: 329
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa484730d57d58148a6f8e69d41e442a
+      internalID: 1171695483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 19782f481b83b7f4e85d438723d57f5e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":329.0,"y":313.0},"gridSpriteOffset":{"x":6.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_0": -8076975832625121653
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_1": 297829269
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_10": -185716554
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_11": 1171695483
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_2": 784598066
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_3": 1223095817
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_4": -252762262
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_5": -1811190233
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_6": 1590424674
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_7": 1861550775
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_8": 2062104413
+      "\u7D2B\u9AEA chibi\u30AD\u30E3\u30E9\u306E\u6B69\u884C\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u30B9\u30D7\u30E9\u30A4\u30C8\u30B7\u30FC\u30C8 (1)_9": -2122603046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
