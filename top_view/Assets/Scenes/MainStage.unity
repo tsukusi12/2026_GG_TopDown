@@ -1893,7 +1893,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   statText: {fileID: 1561070513}
-  gameOverPanel: {fileID: 0}
+  gameOverPanel: {fileID: 849038104}
 --- !u!1 &382554568
 GameObject:
   m_ObjectHideFlags: 0
@@ -14926,7 +14926,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &849038105
 RectTransform:
   m_ObjectHideFlags: 0
@@ -47134,7 +47134,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1340537376}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 354920433}
+        m_TargetAssemblyTypeName: PlayerStats, Assembly-CSharp
+        m_MethodName: Restart
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1340537376
 MonoBehaviour:
   m_ObjectHideFlags: 0
