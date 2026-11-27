@@ -290,8 +290,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Cutscene
   lines:
   - speaker: 
-    text: "\uB9C8\uC744\uC5D0\uC11C \uACE7 \uCD95\uC81C\uAC00 \uC5F4\uB9BD\uB2C8\uB2E4"
-    portrait: {fileID: 0}
+    text: "\uC548\uB155\uD558\uC138\uC694? \uCD0C\uC7A5\uC785\uB2C8\uB2E4."
+    portrait: {fileID: -1227564231286400416, guid: e0f353783acb1a54694059ce0749fd81, type: 3}
+  - speaker: 
+    text: "xx\uC6D4 xx\uC77C \uB9C8\uC744\uC5D0\uC11C \uBD04\uCD95\uC81C\uAC00 \uC5F4\uB9B4
+      \uC608\uC815\uC785\uB2C8\uB2E4."
+    portrait: {fileID: 3226779737303653895, guid: dae7aa3362292304aa6fa1dffd92deba, type: 3}
+  - speaker: 
+    text: "\uC8FC\uBBFC \uC5EC\uB824\uBD84\uB4E4\uC758 \uB9CE\uC740 \uCC38\uC5EC
+      \uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
+    portrait: {fileID: 3226779737303653895, guid: dae7aa3362292304aa6fa1dffd92deba, type: 3}
   picture: {fileID: 1026682934}
   nameText: {fileID: 1565292547}
   bodyText: {fileID: 171581077}
@@ -411,14 +419,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0754717, g: 0.0754717, b: 0.0754717, a: 0.8784314}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
