@@ -29,8 +29,11 @@ public class DialogueBox : MonoBehaviour
   else if (kb.eKey.wasPressedThisFrame)
   {
    if (isOpen) { Next(); }
-   else if (nearTalk != null) { Open(nearTalk); }
-   else if (nearDoor != null) { nearDoor.Use(); }
+            else if (nearTalk != null)
+            {
+                nearTalk.Say();
+            }
+            else if (nearDoor != null) { nearDoor.Use(); }
   }
  }
  public void Open(Talk talk)
@@ -51,13 +54,24 @@ public class DialogueBox : MonoBehaviour
   bool last = index == current.lines.Length - 1;
   if (last && current.choice1 != "") { ShowChoices(); }
  }
- void Next()
- {
-  index += 1;
-  if (index < current.lines.Length) { ShowLine(); }
-  else { Close(); }
- }
- void ShowChoices()
+
+    void Next()
+    {
+        index += 1;
+
+        if (index < current.lines.Length)
+        {
+            ShowLine();
+        }
+        else
+        {
+            Talk ended = current;
+            Close();
+            ended.onEnd.Invoke();
+        }
+    }
+
+    void ShowChoices()
  {
   choosing = true;
   choiceText1.text = "1. " + current.choice1;

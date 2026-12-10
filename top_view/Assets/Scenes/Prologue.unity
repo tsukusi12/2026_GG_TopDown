@@ -291,19 +291,19 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uC548\uB155\uD558\uC138\uC694? \uCD0C\uC7A5\uC785\uB2C8\uB2E4."
-    portrait: {fileID: -1227564231286400416, guid: e0f353783acb1a54694059ce0749fd81, type: 3}
+    portrait: {fileID: 2634884147757268449, guid: f18c3e891d261d1419c4a0c644dc3ef5, type: 3}
   - speaker: 
     text: "xx\uC6D4 xx\uC77C \uB9C8\uC744\uC5D0\uC11C \uBD04\uCD95\uC81C\uAC00 \uC5F4\uB9B4
       \uC608\uC815\uC785\uB2C8\uB2E4."
-    portrait: {fileID: 3226779737303653895, guid: dae7aa3362292304aa6fa1dffd92deba, type: 3}
+    portrait: {fileID: 2634884147757268449, guid: f18c3e891d261d1419c4a0c644dc3ef5, type: 3}
   - speaker: 
     text: "\uC8FC\uBBFC \uC5EC\uB824\uBD84\uB4E4\uC758 \uB9CE\uC740 \uCC38\uC5EC
       \uBD80\uD0C1\uB4DC\uB9BD\uB2C8\uB2E4."
-    portrait: {fileID: 3226779737303653895, guid: dae7aa3362292304aa6fa1dffd92deba, type: 3}
+    portrait: {fileID: 2634884147757268449, guid: f18c3e891d261d1419c4a0c644dc3ef5, type: 3}
   picture: {fileID: 1026682934}
   nameText: {fileID: 1565292547}
   bodyText: {fileID: 171581077}
-  nextScene: MainStage
+  nextScene: VillageScene
 --- !u!114 &979133845
 MonoBehaviour:
   m_ObjectHideFlags: 0

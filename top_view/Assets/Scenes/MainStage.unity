@@ -219,6 +219,7 @@ RectTransform:
   - {fileID: 1399488705}
   - {fileID: 1561070512}
   - {fileID: 735467828}
+  - {fileID: 564437015}
   - {fileID: 153327451}
   - {fileID: 849038105}
   m_Father: {fileID: 0}
@@ -1372,6 +1373,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7d0466e2234e5b4db158d8e9927dcfa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemType: 0
 --- !u!58 &165015116
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -2094,6 +2096,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 242154614}
   dialogueBox: {fileID: 26341070}
 --- !u!58 &281004134
@@ -2225,7 +2230,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -168230549319645913, guid: b187513c0dea7fe4ca97b5244140f594, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2304,7 +2309,7 @@ MonoBehaviour:
   target: {fileID: 1332065004}
   prompt: {fileID: 1942044423}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &294798274
 CircleCollider2D:
@@ -2426,7 +2431,7 @@ MonoBehaviour:
   target: {fileID: 1973079726}
   prompt: {fileID: 998025900}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &298147869
 CircleCollider2D:
@@ -2872,7 +2877,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4110753474940291703, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2973,8 +2978,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db4f4ad5912fd67468c5311373328aca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
-  keys: 0
-  keyText: {fileID: 735467829}
+  fruits: 0
+  flowers: 0
+  fruitText: {fileID: 735467829}
+  flowerText: {fileID: 564437016}
 --- !u!114 &354920433
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3103,6 +3110,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
@@ -3260,6 +3270,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 149193371}
   dialogueBox: {fileID: 26341070}
 --- !u!58 &426298319
@@ -14933,6 +14946,143 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 1
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &564437014
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 564437015}
+  - component: {fileID: 564437017}
+  - component: {fileID: 564437016}
+  m_Layer: 5
+  m_Name: FlowerText
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &564437015
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 564437014}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 26341069}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 0, y: -45}
+  m_SizeDelta: {x: 400, y: 60}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &564437016
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 564437014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\uAF43 0"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: b01154b5842afc749ac711091d93a6d8, type: 2}
+  m_sharedMaterial: {fileID: -1446344377010016204, guid: b01154b5842afc749ac711091d93a6d8, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 40
+  m_fontSizeBase: 40
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &564437017
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 564437014}
+  m_CullTransparentMesh: 1
 --- !u!1 &579945437
 GameObject:
   m_ObjectHideFlags: 0
@@ -14975,6 +15125,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
@@ -15493,6 +15646,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7d0466e2234e5b4db158d8e9927dcfa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemType: 0
 --- !u!58 &697536396
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -15622,7 +15776,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -45}
+  m_AnchoredPosition: {x: 0, y: -100}
   m_SizeDelta: {x: 400, y: 60}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &735467829
@@ -17104,6 +17258,9 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 26341070}
 --- !u!4 &999791199
@@ -17154,7 +17311,7 @@ MonoBehaviour:
   target: {fileID: 2015963062}
   prompt: {fileID: 257588450}
   dialogueBox: {fileID: 26341070}
-  needKeys: 1
+  needFruits: 0
   lockedTalk: {fileID: 2125742543}
 --- !u!58 &1050204994
 CircleCollider2D:
@@ -17248,6 +17405,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
@@ -17528,7 +17688,7 @@ MonoBehaviour:
   target: {fileID: 846267259}
   prompt: {fileID: 781283298}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &1170469836
 CircleCollider2D:
@@ -17733,6 +17893,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
@@ -92023,7 +92186,7 @@ MonoBehaviour:
   target: {fileID: 1207834631}
   prompt: {fileID: 2016524650}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &1243898948
 CircleCollider2D:
@@ -92070,7 +92233,7 @@ Transform:
   m_GameObject: {fileID: 1243898946}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 79.54861, y: 27.26388, z: 0}
+  m_LocalPosition: {x: 36.53, y: 34.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -92427,6 +92590,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7d0466e2234e5b4db158d8e9927dcfa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemType: 0
 --- !u!58 &1315896071
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -92831,6 +92995,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
@@ -95361,6 +95528,9 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 202690297}
   dialogueBox: {fileID: 26341070}
 --- !u!1 &1437431675
@@ -95617,7 +95787,7 @@ MonoBehaviour:
   target: {fileID: 656466814}
   prompt: {fileID: 1325998240}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &1460851543
 CircleCollider2D:
@@ -96055,7 +96225,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -100}
+  m_AnchoredPosition: {x: 0, y: -155}
   m_SizeDelta: {x: 400, y: 150}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1561070513
@@ -96512,7 +96682,7 @@ MonoBehaviour:
   target: {fileID: 1196828346}
   prompt: {fileID: 68940458}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &1692885303
 CircleCollider2D:
@@ -96583,7 +96753,7 @@ MonoBehaviour:
   target: {fileID: 1641334126}
   prompt: {fileID: 120838904}
   dialogueBox: {fileID: 26341070}
-  needKeys: 0
+  needFruits: 0
   lockedTalk: {fileID: 0}
 --- !u!58 &1738614830
 CircleCollider2D:
@@ -96630,7 +96800,7 @@ Transform:
   m_GameObject: {fileID: 1738614828}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -23.30172, y: 23.85155, z: 0}
+  m_LocalPosition: {x: -66.32, y: 30.81, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -96682,6 +96852,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 1304262622}
@@ -96989,6 +97162,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1802514949}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: ChangeTo
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1956836861}
+          m_ObjectArgumentAssemblyTypeName: Talk, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onChoice2:
     m_PersistentCalls:
       m_Calls:
@@ -97004,6 +97189,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 1509330843}
   dialogueBox: {fileID: 26341070}
 --- !u!58 &1802514950
@@ -97135,7 +97323,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4838258350266103855, guid: 3513f1e6fe1d0944fab1991f368a3889, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -97163,6 +97351,7 @@ Transform:
   - {fileID: 1509330845}
   - {fileID: 2085899579}
   - {fileID: 2125853424}
+  - {fileID: 1956836862}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1875260048
@@ -97551,6 +97740,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 1266181802}
   dialogueBox: {fileID: 26341070}
 --- !u!58 &1942446081
@@ -97682,7 +97874,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -168230549319645913, guid: b187513c0dea7fe4ca97b5244140f594, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -97757,6 +97949,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 745294142}
@@ -97918,6 +98113,67 @@ Transform:
   - {fileID: 745294144}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1956836860
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1956836862}
+  - component: {fileID: 1956836861}
+  m_Layer: 0
+  m_Name: Elder_After
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1956836861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1956836860}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aace66c7171cdf4ebc4a0e1d1882473, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Talk
+  lines:
+  - speaker: 
+    text: "\uC870\uC2EC\uD788 \uB2E4\uB140\uC624\uB834"
+    portrait: {fileID: 0}
+  choice1: 
+  choice2: 
+  onChoice1:
+    m_PersistentCalls:
+      m_Calls: []
+  onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
+  prompt: {fileID: 0}
+  dialogueBox: {fileID: 0}
+--- !u!4 &1956836862
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1956836860}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.23462772, y: -14.89825, z: 0}
+  m_LocalScale: {x: 12.5, y: 12.5, z: 12.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1802514953}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1973079725
 GameObject:
   m_ObjectHideFlags: 0
@@ -97994,6 +98250,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 49136442}
@@ -98462,6 +98721,9 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 1088736936}
   dialogueBox: {fileID: 26341070}
 --- !u!58 &2050254921
@@ -98710,6 +98972,9 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 26341070}
 --- !u!4 &2085899579
@@ -98924,6 +99189,9 @@ MonoBehaviour:
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
+  onEnd:
+    m_PersistentCalls:
+      m_Calls: []
   prompt: {fileID: 0}
   dialogueBox: {fileID: 26341070}
 --- !u!4 &2125742544
@@ -98981,6 +99249,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  onEnd:
     m_PersistentCalls:
       m_Calls: []
   prompt: {fileID: 0}
