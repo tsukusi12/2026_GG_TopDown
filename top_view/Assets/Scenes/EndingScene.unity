@@ -158,53 +158,53 @@ MonoBehaviour:
       \uD5A5\uAE0B\uD55C \uAF43\uB4E4\uC774 \uD53C\uC5B4\uB0AC\uB2E4.\n\uBAA8\uB450\uAC00
       \uAE30\uB2E4\uB824 \uC628 \uCD95\uC81C\uC758 \uB0A0\uC774 \uB4DC\uB514\uC5B4
       \uCC3E\uC544\uC654\uB2E4."
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: 4072695797138200860, guid: a87ade9ae3da74c4a9d4497fae0e8a28, type: 3}
   - speaker: "\uBCA0\uB9AC"
     text: "\uC5EC\uAE30\uBD10! \uC774 \uB9DB\uC788\uB294 \uD30C\uC774\uB4E4 \uBCF4\uC5EC?\n\uB124\uAC00
       \uB3C4\uC640\uC900 \uB355\uBD84\uC5D0 \uB9DB\uC788\uB294 \uACFC\uC77C \uD30C\uC774\uB97C
       \uC794\uB729 \uB9CC\uB4E4 \uC218 \uC788\uC5C8\uC5B4!"
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -7377691862449352100, guid: d4e0d9c93e6f4e34885e2ca61f7abf1f, type: 3}
   - speaker: "\uBCA0\uB9AC"
     text: "\uC624\uB298\uC740 \uB9C8\uC744 \uC0AC\uB78C\uB4E4 \uBAA8\uB450 \uBC30\uBD88\uB9AC
       \uBA39\uC744 \uC218 \uC788\uACA0\uB294\uAC78?\n\uC815\uB9D0 \uACE0\uB9C8\uC6CC!"
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -7377691862449352100, guid: d4e0d9c93e6f4e34885e2ca61f7abf1f, type: 3}
   - speaker: "\uC5D8"
     text: "\uCD95\uC81C \uC7A5\uC2DD\uB4E4 \uC5B4\uB54C? \uAF43\uB4E4\uC774 \uC815\uB9D0
       \uC608\uC058\uC9C0 \uC54A\uC544?"
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -4694588006159164194, guid: 261e3f36319a67147988dcb5182819a5, type: 3}
   - speaker: "\uC5D8"
     text: "\uB124\uAC00 \uAC00\uC838\uB2E4\uC900 \uAF43\uB4E4 \uB355\uBD84\uC5D0
       \uCD95\uC81C \uBD84\uC704\uAE30\uAC00 \uD6E8\uC52C \uD654\uC0AC\uD574\uC84C\uC5B4.\n\uB9C8\uC744\uC774
       \uC774\uB807\uAC8C \uC544\uB984\uB2E4\uC6CC\uC9C4 \uAC74 \uC624\uB79C\uB9CC\uC778
       \uAC83 \uAC19\uC544."
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -4694588006159164194, guid: 261e3f36319a67147988dcb5182819a5, type: 3}
   - speaker: "\uCD0C\uC7A5"
     text: "\uD5C8\uD5C8, \uBAA8\uB450 \uC990\uAC70\uC6CC\uD558\uB294 \uBAA8\uC2B5\uC744
       \uBCF4\uB2C8 \uCC38 \uAE30\uC058\uAD6C\uB098.\n\uC774\uBC88 \uCD95\uC81C\uB97C
       \uC900\uBE44\uD558\uB294 \uB370 \uB124\uAC00 \uD070 \uB3C4\uC6C0\uC744 \uC8FC\uC5C8\uB2E8\uB2E4."
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -2113004778600003431, guid: 269305f9cd78f0547b1e60df915bcf21, type: 3}
   - speaker: "\uCD0C\uC7A5"
     text: "\uBCA0\uB9AC\uC640 \uC5D8\uB3C4 \uB124 \uB355\uBD84\uC5D0 \uBB34\uC0AC\uD788
       \uC900\uBE44\uB97C \uB9C8\uCE60 \uC218 \uC788\uC5C8\uB2E4\uACE0 \uD558\uB354\uAD6C\uB098.\n\uB355\uBD84\uC5D0
       \uC6B0\uB9AC \uB9C8\uC744\uC5D0 \uC624\uB798\uB3C4\uB85D \uAE30\uC5B5\uC5D0
       \uB0A8\uC744 \uD558\uB8E8\uAC00 \uC0DD\uACBC\uC5B4. \uC815\uB9D0 \uC218\uACE0
       \uB9CE\uC558\uB2E4."
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: -2113004778600003431, guid: 269305f9cd78f0547b1e60df915bcf21, type: 3}
   - speaker: 
     text: "\uADF8\uB807\uAC8C \uBAA8\uB450\uC758 \uB178\uB825\uC73C\uB85C \uCD95\uC81C\uB294
       \uBB34\uC0AC\uD788 \uB9C9\uC744 \uC62C\uB838\uB2E4.\n\uB9DB\uC788\uB294 \uC74C\uC2DD\uACFC
       \uC544\uB984\uB2E4\uC6B4 \uAF43, \uADF8\uB9AC\uACE0 \uC6C3\uC74C\uC18C\uB9AC\uAC00
       \uB9C8\uC744\uC744 \uAC00\uB4DD \uCC44\uC6E0\uB2E4.\n"
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: 572680143766232741, guid: d9ff0268c3bd87147ab79f422b93dde6, type: 3}
   - speaker: 
     text: "\uC791\uC740 \uB3C4\uC6C0\uC73C\uB85C \uC2DC\uC791\uB41C \uC77C\uC774
       \uC5B4\uB290\uC0C8 \uBAA8\uB450\uC5D0\uAC8C \uC18C\uC911\uD55C \uCD94\uC5B5\uC774
       \uB418\uC5C8\uB2E4.\n\uC624\uB298\uC758 \uB530\uB73B\uD55C \uAE30\uC5B5\uC740
       \uC624\uB798\uB3C4\uB85D \uC774 \uB9C8\uC744\uC5D0 \uB0A8\uC744 \uAC83\uC774\uB2E4."
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: 572680143766232741, guid: d9ff0268c3bd87147ab79f422b93dde6, type: 3}
   - speaker: 
     text: '- THE END -'
-    portrait: {fileID: 5976799245893726122, guid: 90ff7f899aace0d44b2cf1a4d1a7c2c0, type: 3}
+    portrait: {fileID: 572680143766232741, guid: d9ff0268c3bd87147ab79f422b93dde6, type: 3}
   picture: {fileID: 1731266827}
   nameText: {fileID: 2016160182}
   bodyText: {fileID: 2078022209}
