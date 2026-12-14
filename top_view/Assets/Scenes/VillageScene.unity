@@ -219,7 +219,7 @@ RectTransform:
   - {fileID: 222700591}
   - {fileID: 1399488705}
   - {fileID: 152580756}
-  - {fileID: 153327451}
+  - {fileID: 1802188756}
   - {fileID: 849038105}
   - {fileID: 1854160205}
   - {fileID: 1781814121}
@@ -1034,13 +1034,14 @@ GameObject:
   - component: {fileID: 153327451}
   - component: {fileID: 153327453}
   - component: {fileID: 153327452}
+  - component: {fileID: 153327454}
   m_Layer: 5
-  m_Name: KeyText
+  m_Name: QuestText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &153327451
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1053,12 +1054,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 26341069}
+  m_Father: {fileID: 1802188756}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -90}
-  m_SizeDelta: {x: 400, y: 60}
+  m_AnchoredPosition: {x: 30, y: -30}
+  m_SizeDelta: {x: 468.83, y: 60}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &153327452
 MonoBehaviour:
@@ -1080,7 +1081,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\uC5F4\uC1E0 0"
+  m_text: "\uCD0C\uC7A5\uB2D8\uC744 \uB9CC\uB098\uB7EC \uAC00\uC790."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b01154b5842afc749ac711091d93a6d8, type: 2}
   m_sharedMaterial: {fileID: -1446344377010016204, guid: b01154b5842afc749ac711091d93a6d8, type: 2}
@@ -1146,7 +1147,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 4.3018494, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1160,6 +1161,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 153327450}
   m_CullTransparentMesh: 1
+--- !u!114 &153327454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 153327450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7578ea71abc729a4b981c45ed70203a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestTextUI
+  questText: {fileID: 153327452}
 --- !u!1 &193481683
 GameObject:
   m_ObjectHideFlags: 0
@@ -1982,6 +1996,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 153327454}
+        m_TargetAssemblyTypeName: QuestTextUI, Assembly-CSharp
+        m_MethodName: SetQuestText
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\uCD0C\uC7A5\uB2D8\uAED8 \uAC00\uBCF4\uC790."
+          m_BoolArgument: 0
+        m_CallState: 2
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
@@ -2532,12 +2558,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4110753474940291703, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
+  m_Sprite: {fileID: -4110753474940291703, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.875, y: 1}
+  m_Size: {x: 20.8125, y: 19.5625}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -2551,7 +2577,7 @@ Transform:
   m_GameObject: {fileID: 354920425}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.93, y: -0.62, z: 0}
+  m_LocalPosition: {x: -2.15, y: -0.62, z: 0}
   m_LocalScale: {x: 0.08, y: 0.08, z: 0.08}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -2603,21 +2629,21 @@ MonoBehaviour:
   moveSpeed: 4
   frameTime: 0.15
   downSprites:
-  - {fileID: -4110753474940291703, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: 4131944971931226586, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: -3010386742384417115, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
+  - {fileID: -4110753474940291703, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: 4131944971931226586, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: -3010386742384417115, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
   upSprites:
-  - {fileID: -5495742599500826501, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: 219919823642154502, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: -4505319764004721524, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
+  - {fileID: -5495742599500826501, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: 219919823642154502, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: -4505319764004721524, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
   leftSprites:
-  - {fileID: -2110659218878016046, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: -2465070429063246940, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: 8250648463274317775, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
+  - {fileID: -2110659218878016046, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: -2465070429063246940, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: 8250648463274317775, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
   rightSprites:
-  - {fileID: -3645775531669148950, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: 5406347598903809013, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
-  - {fileID: 3665002486006224070, guid: 7118ba03e3216104eb245f7ff7da9d8f, type: 3}
+  - {fileID: -3645775531669148950, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: 5406347598903809013, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
+  - {fileID: 3665002486006224070, guid: 2d282d9fc40014f498c1d76601df3ae4, type: 3}
   dialogueBox: {fileID: 26341070}
 --- !u!114 &354920432
 MonoBehaviour:
@@ -3092,6 +3118,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 153327454}
+        m_TargetAssemblyTypeName: QuestTextUI, Assembly-CSharp
+        m_MethodName: SetQuestText
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\uBC2D\uC5D0\uC11C \uAF43 3\uAC1C \uC5BB\uAE30."
           m_BoolArgument: 0
         m_CallState: 2
   onChoice2:
@@ -15601,6 +15639,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 153327454}
+        m_TargetAssemblyTypeName: QuestTextUI, Assembly-CSharp
+        m_MethodName: SetQuestText
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\uC232\uC5D0\uC11C \uACFC\uC77C 3\uAC1C \uC5BB\uAE30."
+          m_BoolArgument: 0
+        m_CallState: 2
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
@@ -15754,6 +15804,18 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 153327454}
+        m_TargetAssemblyTypeName: QuestTextUI, Assembly-CSharp
+        m_MethodName: SetQuestText
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\uC5D8\uC5D0\uAC8C \uAC00\uBCF4\uC790."
           m_BoolArgument: 0
         m_CallState: 2
   onChoice2:
@@ -16042,7 +16104,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 2.39}
   m_EdgeRadius: 0
 --- !u!4 &1168540209
 Transform:
@@ -16053,7 +16115,7 @@ Transform:
   m_GameObject: {fileID: 1168540206}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.06, y: 1.94, z: 0}
+  m_LocalPosition: {x: 10.49, y: 1.94, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -93389,7 +93451,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.38, y: 1}
   m_EdgeRadius: 0
 --- !u!4 &1378220737
 Transform:
@@ -93443,7 +93505,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -50, y: 320}
+  m_AnchoredPosition: {x: -50, y: 400}
   m_SizeDelta: {x: 700, y: 200}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1399488706
@@ -95182,6 +95244,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 153327454}
+        m_TargetAssemblyTypeName: QuestTextUI, Assembly-CSharp
+        m_MethodName: SetQuestText
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "\uBCA0\uB9AC\uC5D0\uAC8C \uAC00\uBCF4\uC790."
+          m_BoolArgument: 0
+        m_CallState: 2
   onChoice2:
     m_PersistentCalls:
       m_Calls: []
@@ -95319,6 +95393,82 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76f25e0aa64a73e4ab7d30b37b9ccc6c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuitGame
+--- !u!1 &1802188755
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1802188756}
+  - component: {fileID: 1802188758}
+  - component: {fileID: 1802188757}
+  m_Layer: 5
+  m_Name: QuestPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1802188756
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1802188755}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 153327451}
+  m_Father: {fileID: 26341069}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -315.03, y: -130.06}
+  m_SizeDelta: {x: 530.07, y: 160.12}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1802188757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1802188755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.9411765}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1802188758
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1802188755}
+  m_CullTransparentMesh: 1
 --- !u!1 &1802514948
 GameObject:
   m_ObjectHideFlags: 0

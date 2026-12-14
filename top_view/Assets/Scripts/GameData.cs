@@ -17,6 +17,9 @@ public static class GameData
 
     public static int questStage = 0;
 
+   
+    public static string currentQuestText = "촌장님을 만나러 가자.";
+
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void Init()
     {
@@ -37,5 +40,7 @@ public static class GameData
         farmGateOpened = false;
 
         questStage = 0;
+
+        currentQuestText = "촌장님을 만나러 가자.";
     }
 }

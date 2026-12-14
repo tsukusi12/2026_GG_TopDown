@@ -35,15 +35,40 @@ public class Inventory : MonoBehaviour
     {
         GameData.fruits++;
         Refresh();
+
+        
+        if (GameData.fruits == 3)
+        {
+            GameData.currentQuestText = "베리에게 돌아가 과일을 전달하자.";
+            RefreshQuestObjective();
+        }
     }
 
     public void AddFlower()
     {
         GameData.flowers++;
         Refresh();
+
+        
+        if (GameData.flowers == 3)
+        {
+            GameData.currentQuestText = "엘에게 돌아가 꽃을 전달하자.";
+            RefreshQuestObjective();
+        }
     }
 
     
+    private void RefreshQuestObjective()
+    {
+        QuestTextUI questUI = FindFirstObjectByType<QuestTextUI>();
+
+        if (questUI != null)
+        {
+            questUI.RefreshQuestText();
+        }
+    }
+
+
     public bool RemoveFruit(int amount)
     {
         if (GameData.fruits < amount)
@@ -55,7 +80,7 @@ public class Inventory : MonoBehaviour
         return true;
     }
 
-    
+
     public bool RemoveFlower(int amount)
     {
         if (GameData.flowers < amount)
