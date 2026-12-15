@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: "\uC624\uB80C\uC9C0\uB098\uBB34_3"
+  m_Name: "\uC77C\uB7EC\uC2A4\uD2B82_4"
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 1772928130, guid: b846426e5353d8b4cb472586065bd965, type: 3}
+  m_Sprite: {fileID: -57195593, guid: 6664e6ece2c56a748a8bb7347424df5f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
